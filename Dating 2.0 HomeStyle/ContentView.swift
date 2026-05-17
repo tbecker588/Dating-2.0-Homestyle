@@ -1,55 +1,50 @@
-//
-//  ContentView.swift
-//  Dating 2.0 HomeStyle
-//
-//  Created by Thomas Becker on 17.05.26.
-//
-
 import SwiftUI
-import SwiftData
 
 struct ContentView: View {
-    @Environment(\.modelContext) private var modelContext
-    @Query private var items: [Item]
+    @StateObject private var appViewModel = AppViewModel()
+    @State private var showingAuthSheet = false
+    @State private var showingProfileSetup = false
+    @State private var showingProfileEdit = false
 
     var body: some View {
-        NavigationSplitView {
-            List {
-                ForEach(items) { item in
-                    NavigationLink {
-                        Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
-                    } label: {
-                        Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
-                    }
-                }
-                .onDelete(perform: deleteItems)
-            }
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    EditButton()
-                }
-                ToolbarItem {
-                    Button(action: addItem) {
-                        Label("Add Item", systemImage: "plus")
-                    }
-                }
-            }
-        } detail: {
-            Text("Select an item")
+        MainTabView(
+            currentUser: appViewModel.currentUser ?? MockProfiles.currentUser,
+            isLoggedIn: appViewModel.isLoggedIn
+        ) {
+            showingAuthSheet = true
+        } onEditProfileTap: {
+            showingProfileEdit = true
         }
-    }
-
-    private func addItem() {
-        withAnimation {
-            let newItem = Item(timestamp: Date())
-            modelContext.insert(newItem)
+        .sheet(isPresented: $showingAuthSheet) {
+            LoginView(
+                hasRegisteredAccount: appViewModel.hasRegisteredAccount,
+                onLogin: { email, password in
+                    appViewModel.login(email: email, password: password)
+                },
+                onRegister: { email, password in
+                    let result = appViewModel.registerAccount(email: email, password: password)
+                    if result == nil {
+                        showingProfileSetup = true
+                    }
+                    return result
+                }
+            )
         }
-    }
-
-    private func deleteItems(offsets: IndexSet) {
-        withAnimation {
-            for index in offsets {
-                modelContext.delete(items[index])
+        .sheet(isPresented: $showingProfileSetup) {
+            ProfileSetupView(
+                prefilledEmail: appViewModel.registrationEmail,
+                prefilledProfile: appViewModel.currentUser
+            ) { profile, imageDatas in
+                appViewModel.completeProfileSetup(profile: profile, imageDatas: imageDatas)
+                showingProfileSetup = false
+            }
+        }
+        .sheet(isPresented: $showingProfileEdit) {
+            NavigationStack {
+                EditProfileView(profile: appViewModel.currentUser ?? MockProfiles.currentUser) { profile in
+                    appViewModel.updateEditableProfile(profile: profile, imageDatas: [])
+                    showingProfileEdit = false
+                }
             }
         }
     }
@@ -57,5 +52,5 @@ struct ContentView: View {
 
 #Preview {
     ContentView()
-        .modelContainer(for: Item.self, inMemory: true)
+        .environmentObject(UnlockContactManager())
 }

@@ -1,0 +1,40 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Chat/UnlockedChatsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Meine Chats",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schalte ein Profil frei, um dauerhaft schreiben zu koennen.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "Noch keine Freischaltungen",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Freigeschaltet",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 37
+        }
+      }
+    ]
+  },
+  "version": 1
+}

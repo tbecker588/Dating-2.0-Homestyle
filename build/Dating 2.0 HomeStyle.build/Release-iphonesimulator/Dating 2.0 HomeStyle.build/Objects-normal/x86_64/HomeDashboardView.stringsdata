@@ -1,0 +1,104 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Home/HomeDashboardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Bitte zuerst oben die Anmeldekachel druecken und registrieren oder mit Zugangsdaten anmelden.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "Archiv",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dating 2.0",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 171
+        }
+      },
+      {
+        "comment": "",
+        "key": "Home",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 174
+        }
+      },
+      {
+        "comment": "",
+        "key": "Style",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 177
+        }
+      },
+      {
+        "comment": "",
+        "key": "Papierkorb",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Angemeldet",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 214
+        }
+      },
+      {
+        "comment": "",
+        "key": "Anmeldekachel",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 214
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ • Daten lokal auf dem Geraet",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 216
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nicht angemeldet - tippen zum Anmelden oder Registrieren",
+        "location": {
+          "startingColumn": 94,
+          "startingLine": 216
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tom's Software 2.0",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 250
+        }
+      },
+      {
+        "comment": "",
+        "key": "© 2026 Alle Rechte vorbehalten",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 253
+        }
+      }
+    ]
+  },
+  "version": 1
+}

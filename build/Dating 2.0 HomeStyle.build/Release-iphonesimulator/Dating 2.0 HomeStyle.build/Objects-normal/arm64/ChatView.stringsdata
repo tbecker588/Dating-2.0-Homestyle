@@ -1,0 +1,24 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Chat/ChatView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Nachricht schreiben",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "Senden",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 54
+        }
+      }
+    ]
+  },
+  "version": 1
+}

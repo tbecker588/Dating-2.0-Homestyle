@@ -1,0 +1,48 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild build -project "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle.xcodeproj" -target "Dating 2.0 HomeStyle" -sdk iphonesimulator CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator26.4
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Dating 2.0 HomeStyle' in project 'Dating 2.0 HomeStyle' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.4.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: ad686414c708445b0f7a1a53655b49ed
+Build description path: /Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/build/XCBuildData/ad686414c708445b0f7a1a53655b49ed.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.4.sdk /var/folders/sq/2pm_6ngj1gq52g7mfcfrbgd80000gn/C/com.apple.DeveloperTools/26.4.1-17E202/Xcode/SDKStatCaches.noindex/iphonesimulator26.4-23E252-686eebb5dc1d8ecb277353a59184f4aa.sdkstatcache
+    cd /Users/thomasbecker/Desktop/Xcode\ Projekte/Dating\ 2.0\ HomeStyle/Dating\ 2.0\ HomeStyle.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.4.sdk -o /var/folders/sq/2pm_6ngj1gq52g7mfcfrbgd80000gn/C/com.apple.DeveloperTools/26.4.1-17E202/Xcode/SDKStatCaches.noindex/iphonesimulator26.4-23E252-686eebb5dc1d8ecb277353a59184f4aa.sdkstatcache
+
+ProcessInfoPlistFile /Users/thomasbecker/Desktop/Xcode\ Projekte/Dating\ 2.0\ HomeStyle/build/Release-iphonesimulator/Dating\ 2.0\ HomeStyle.app/Info.plist /Users/thomasbecker/Desktop/Xcode\ Projekte/Dating\ 2.0\ HomeStyle/Dating\ 2.0\ HomeStyle/Info.plist (in target 'Dating 2.0 HomeStyle' from project 'Dating 2.0 HomeStyle')
+    cd /Users/thomasbecker/Desktop/Xcode\ Projekte/Dating\ 2.0\ HomeStyle
+    builtin-infoPlistUtility /Users/thomasbecker/Desktop/Xcode\ Projekte/Dating\ 2.0\ HomeStyle/Dating\ 2.0\ HomeStyle/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/thomasbecker/Desktop/Xcode\ Projekte/Dating\ 2.0\ HomeStyle/build/Release-iphonesimulator/Dating\ 2.0\ HomeStyle.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/thomasbecker/Desktop/Xcode\ Projekte/Dating\ 2.0\ HomeStyle/build/Dating\ 2.0\ HomeStyle.build/Release-iphonesimulator/Dating\ 2.0\ HomeStyle.build/assetcatalog_generated_info.plist -o /Users/thomasbecker/Desktop/Xcode\ Projekte/Dating\ 2.0\ HomeStyle/build/Release-iphonesimulator/Dating\ 2.0\ HomeStyle.app/Info.plist
+
+** BUILD SUCCEEDED **
+
