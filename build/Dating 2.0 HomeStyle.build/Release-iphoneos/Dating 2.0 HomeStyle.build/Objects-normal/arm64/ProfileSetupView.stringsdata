@@ -1,0 +1,328 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Profile/ProfileSetupView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Profil bearbeiten",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 176
+        }
+      },
+      {
+        "comment": "",
+        "key": "Profil erstellen",
+        "location": {
+          "startingColumn": 75,
+          "startingLine": 176
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bilder",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Persoenliche Pflichtdaten",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bearbeitbare Profilangaben",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Matching",
+        "location": {
+          "startingColumn": 79,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Interessen",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 99
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hobbys (mind. 5, max. 10)",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 115
+        }
+      },
+      {
+        "comment": "",
+        "key": "Charaktereigenschaften (max. 5)",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 131
+        }
+      },
+      {
+        "comment": "",
+        "key": "Persoenliche Beschreibung",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 147
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wichtige Hinweise",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 158
+        }
+      },
+      {
+        "comment": "",
+        "key": "Mindestens 3, maximal 8 Bilder. KI-generierte Bilder sind nicht erlaubt.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ausgewaehlt: %lld/8",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bilder waehlen",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "Vorname",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 42
+        }
+      },
+      {
+        "comment": "",
+        "key": "Name",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 44
+        }
+      },
+      {
+        "comment": "",
+        "key": "E-Mail",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Telefonnummer",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "Groesse: %lld cm",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 53
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gewicht: %lld kg",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 55
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geburtsdatum",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 57
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geburtsort",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "PLZ",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wohnort",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 64
+        }
+      },
+      {
+        "comment": "",
+        "key": "Strasse und Hausnummer",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pflichtangaben und Bilder bleiben nach der Registrierung gesperrt. Aenderbar sind nur freiwillige Profilangaben.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geschlecht",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 79
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gesuchtes Geschlecht",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bevorzugter Kontakt",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ich suche ... (z.B. feste Beziehung, Freundschaft, Abenteuer)",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beruf",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Interessen sind getrennt von Hobbies und beschreiben Themen, die dir wichtig sind.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 110
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ausgewaehlt: %lld/10",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 126
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ausgewaehlt: %lld/5",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 142
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beschreibe dich (max. 1000 Zeichen)",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 148
+        }
+      },
+      {
+        "comment": "",
+        "key": "Datenspeicherung: Diese Daten werden nicht auf unseren Servern gespeichert, sondern nur lokal auf diesem Endgeraet. Wir stellen lediglich die Plattform bereit.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 161
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ich bestaetige: Die hochgeladenen Bilder sind nicht KI-generiert.",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 159
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ich habe verstanden: Ausweisbezogene Daten werden spaeter verifiziert, fehlerhafte Angaben koennen automatisch korrigiert werden und sind spaeter nur ueber Admin aenderbar.",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 160
+        }
+      },
+      {
+        "comment": "",
+        "key": "Aenderungen speichern",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 167
+        }
+      },
+      {
+        "comment": "",
+        "key": "Profil speichern",
+        "location": {
+          "startingColumn": 77,
+          "startingLine": 167
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -2,6 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Die Kamera wird fuer die direkte Aufnahme von Ausweisbildern und dem Verifizierungs-Selfie benoetigt.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Der Standort wird verwendet, um die Entfernung zu anderen Profilen fuer Dich korrekt zu berechnen.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Die Mediathek wird benoetigt, damit Du vorhandene Verifizierungsbilder auswaehlen kannst.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>remote-notification</string>

@@ -4,10 +4,18 @@
     "Localizable": [
       {
         "comment": "",
+        "key": "Kontaktmöglichkeit: ",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
         "key": "Nachricht schreiben",
         "location": {
           "startingColumn": 27,
-          "startingLine": 50
+          "startingLine": 75
         }
       },
       {
@@ -15,7 +23,7 @@
         "key": "Senden",
         "location": {
           "startingColumn": 24,
-          "startingLine": 54
+          "startingLine": 79
         }
       }
     ]

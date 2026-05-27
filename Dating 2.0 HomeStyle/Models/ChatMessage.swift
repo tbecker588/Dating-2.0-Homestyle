@@ -6,7 +6,7 @@ enum MessageSender: String, Codable {
 }
 
 struct ChatMessage: Identifiable, Codable, Hashable {
-    let id: UUID
+    let id: String
     let contactID: UUID
     let sender: MessageSender
     let text: String

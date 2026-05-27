@@ -90,24 +90,44 @@ enum HobbyOption: String, Codable, CaseIterable, Identifiable {
     }
 }
 
-enum AttachmentStyle: String, Codable, CaseIterable, Identifiable {
-    case secure
-    case anxious
-    case ambivalent
-    case avoidant
-    case fearfulAvoidant
-    case disorganized
+enum InterestOption: String, Codable, CaseIterable, Identifiable {
+    case tiefgang
+    case familienleben
+    case karriere
+    case achtsamkeit
+    case kultur
+    case reisenPlanen
+    case technik
+    case psychologie
+    case kulinarik
+    case naturverbundenheit
+    case fitnessLifestyle
+    case kreativitaet
+    case spiritualitaet
+    case nachhaltigkeit
+    case tierschutz
+    case sozialesEngagement
 
     var id: String { rawValue }
 
     var title: String {
         switch self {
-        case .secure: return "Sicher"
-        case .anxious: return "Aengstlich"
-        case .ambivalent: return "Ambivalent"
-        case .avoidant: return "Vermeidend"
-        case .fearfulAvoidant: return "Aengstlich-vermeidend"
-        case .disorganized: return "Desorganisiert"
+        case .tiefgang: return "Tiefe Gespraeche"
+        case .familienleben: return "Familie"
+        case .karriere: return "Karriere"
+        case .achtsamkeit: return "Achtsamkeit"
+        case .kultur: return "Kultur"
+        case .reisenPlanen: return "Reiseplaene"
+        case .technik: return "Technik"
+        case .psychologie: return "Psychologie"
+        case .kulinarik: return "Kulinarik"
+        case .naturverbundenheit: return "Naturverbunden"
+        case .fitnessLifestyle: return "Lifestyle"
+        case .kreativitaet: return "Kreativitaet"
+        case .spiritualitaet: return "Spiritualitaet"
+        case .nachhaltigkeit: return "Nachhaltigkeit"
+        case .tierschutz: return "Tierschutz"
+        case .sozialesEngagement: return "Engagement"
         }
     }
 }
@@ -181,6 +201,23 @@ enum Gender: String, Codable, CaseIterable, Identifiable {
     }
 }
 
+enum AccountStatus: String, Codable, CaseIterable {
+    case active
+    case disabled
+    case deleted
+
+    var title: String {
+        switch self {
+        case .active:
+            return "Aktiv"
+        case .disabled:
+            return "Deaktiviert"
+        case .deleted:
+            return "Geloescht"
+        }
+    }
+}
+
 struct UserProfile: Identifiable, Codable, Hashable {
     enum ContactMethod: String, Codable, CaseIterable, Identifiable {
         case none
@@ -202,6 +239,7 @@ struct UserProfile: Identifiable, Codable, Hashable {
     }
 
     let id: UUID
+    var authUserId: String? = nil
     var preferredContact: ContactMethod = .none
     var name: String
     var firstName: String = ""
@@ -212,25 +250,40 @@ struct UserProfile: Identifiable, Codable, Hashable {
     var city: String
     var heightCm: Int = 170
     var weightKg: Int = 70
+    var hasChildren: Bool? = nil
     var birthDate: Date = Date()
     var birthPlace: String = ""
     var postalCode: String = ""
     var streetAndHouseNumber: String = ""
     var gender: Gender
     var seekingGender: Gender
+    var searchingFor: String = ""
     var bio: String
-    var interests: [String]
+    var interests: [String] = []
     var hobbies: [HobbyOption] = []
-    var attachmentStyle: AttachmentStyle = .secure
     var personalityTraits: [PersonalityTrait] = []
     var occupation: String = ""
     var photoSystemName: String
     var localPhotoCount: Int = 0
     var localPhotoFileNames: [String] = []
+    var remoteImageURL: String = ""
+    var remoteImageURLs: [String] = []
+    var locationLatitude: Double? = nil
+    var locationLongitude: Double? = nil
     var hasConfirmedNoAIImages: Bool = false
     var idDataEditableByAdminOnly: Bool = false
+    var accountStatus: AccountStatus = .active
     var verificationStatus: VerificationStatus
     var distanceKm: Int
+
+    var isSeedTestAccount: Bool {
+        let normalizedEmail = email.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        return normalizedEmail.hasPrefix("seed.") && normalizedEmail.hasSuffix("@example.com")
+    }
+
+    var effectiveVerificationStatus: VerificationStatus {
+        isSeedTestAccount ? .verified : verificationStatus
+    }
 
     var shortDescription: String {
         bio.count > 90 ? String(bio.prefix(90)) + "..." : bio

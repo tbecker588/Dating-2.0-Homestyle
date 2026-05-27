@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PayPal Checkout Live</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f6f7fb;
+      color: #1f2937;
+    }
+
+    .page {
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 12px 36px rgba(15, 23, 42, 0.12);
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+    }
+
+    .meta {
+      margin-bottom: 20px;
+      color: #4b5563;
+      line-height: 1.6;
+    }
+
+    .status {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      display: none;
+      white-space: pre-wrap;
+      line-height: 1.5;
+    }
+
+    .status.visible {
+      display: block;
+    }
+
+    .status.success {
+      background: #e7f8ee;
+      color: #166534;
+    }
+
+    .status.error {
+      background: #fdeaea;
+      color: #991b1b;
+    }
+
+    .status.info {
+      background: #e9f2ff;
+      color: #1d4ed8;
+    }
+
+    #paypal-button-container {
+      min-height: 46px;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <h1>PayPal Checkout</h1>
+
+      <p class="meta">
+        Diese Seite nutzt PayPal Checkout mit Orders API v2 im Live-Modus.
+        Die Bestellung wird serverseitig erzeugt und nach erfolgreichem Capture serverseitig als bezahlt markiert.
+      </p>
+
+      <div id="paypal-button-container"></div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script
+    src="https://www.paypal.com/sdk/js?client-id=AY0mRBbZ5JMz5Kpl2uw69aS9cSRayT7BLb_ulIUuoso2tyS3bPjjiiRzHKB0gn999aG312JhNTathlxi&currency=EUR&intent=capture&components=buttons"
+    data-sdk-integration-source="developer-studio"
+  ></script>
+
+  <script>
+    const statusElement = document.getElementById('status');
+    const searchParams = new URLSearchParams(window.location.search);
+    const authUserId = searchParams.get('authUserId') || '';
+    const parentOrigin = searchParams.get('parentOrigin') || '';
+
+    function showStatus(type, message) {
+      statusElement.className = 'status visible ' + type;
+      statusElement.textContent = message;
+    }
+
+    function resultMessage(message) {
+      statusElement.className = 'status visible info';
+      statusElement.innerHTML = message;
+    }
+
+    async function postJson(url, payload) {
+      const response = await fetch(url, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(payload || {})
+      });
+
+      const rawText = await response.text();
+      let data = null;
+
+      try {
+        data = rawText ? JSON.parse(rawText) : null;
+      } catch (error) {
+        throw new Error('Ungültige JSON-Antwort vom Server: ' + rawText);
+      }
+
+      if (!response.ok) {
+        const message = data && data.error ? data.error : 'Serverfehler bei ' + url;
+        throw new Error(message);
+      }
+
+      return data;
+    }
+
+    function notifyParent(payload) {
+      if (!parentOrigin || window.parent === window) {
+        return;
+      }
+
+      window.parent.postMessage(
+        Object.assign(
+          {
+            source: 'tobede-paypal-checkout'
+          },
+          payload
+        ),
+        parentOrigin
+      );
+    }
+
+    async function initCheckout() {
+      const sdkScript = document.querySelector('script[src*="paypal.com/sdk/js"]');
+      const sdkSrc = sdkScript ? sdkScript.getAttribute('src') || '' : '';
+
+      if (!sdkSrc || sdkSrc.includes('client-id=DEINE_PAYPAL_SANDBOX_CLIENT_ID_HIER')) {
+        showStatus('error', 'Bitte zuerst in paypal-checkout.html im PayPal-SDK-Script eine gültige PayPal Client-ID eintragen.');
+        return;
+      }
+
+      if (typeof paypal === 'undefined' || !paypal.Buttons) {
+        showStatus('error', 'PayPal SDK wurde nicht korrekt geladen.');
+        return;
+      }
+
+      if (!authUserId) {
+        showStatus('error', 'Es wurde keine authUserId übergeben. Der Token-Kauf kann keinem Dating-Profil zugeordnet werden.');
+        return;
+      }
+
+      try {
+        paypal.Buttons({
+          style: {
+            shape: 'rect',
+            layout: 'vertical',
+            color: 'gold',
+            label: 'paypal'
+          },
+
+          message: {
+            amount: 5
+          },
+
+          createOrder: async function () {
+            showStatus('info', 'Bestellung wird serverseitig erstellt...');
+
+            try {
+              const data = await postJson('/api/paypal/create-order.php', {
+                authUserId: authUserId
+              });
+
+              if (!data || !data.orderID) {
+                const errorDetail = data && data.details && data.details[0]
+                  ? data.details[0].issue + ' ' + data.details[0].description + ' (' + (data.debug_id || '-') + ')'
+                  : JSON.stringify(data);
+                throw new Error(errorDetail || 'Das Backend hat keine orderID zurückgegeben.');
+              }
+
+              return data.orderID;
+            } catch (error) {
+              console.error(error);
+              throw error;
+            }
+          },
+
+          onApprove: async function (data, actions) {
+            showStatus('info', 'Zahlung wird serverseitig bestätigt...');
+
+            try {
+              const result = await postJson('/api/paypal/capture-order.php', {
+                orderID: data.orderID
+              });
+
+              const errorDetail = result && result.details && result.details[0] ? result.details[0] : null;
+
+              if (errorDetail && errorDetail.issue === 'INSTRUMENT_DECLINED') {
+                return actions.restart();
+              }
+
+              if (errorDetail) {
+                throw new Error(errorDetail.description + ' (' + (result.debug_id || '-') + ')');
+              }
+
+              if (!result || (!result.captureID && !result.status)) {
+                throw new Error(JSON.stringify(result));
+              }
+
+              resultMessage(
+                'Transaction ' + (result.status || '-') + ': ' + (result.captureID || '-') + '<br><br>' +
+                'Order-ID: ' + (result.orderID || '-') + '<br>' +
+                'Tokenstand: ' + (typeof result.tokenBalance === 'number' ? result.tokenBalance : '-')
+              );
+
+              notifyParent({
+                type: 'purchase-completed',
+                orderID: result.orderID || '',
+                captureID: result.captureID || '',
+                tokenBalance: typeof result.tokenBalance === 'number' ? result.tokenBalance : undefined,
+                grantedTokens: typeof result.grantedTokens === 'number' ? result.grantedTokens : 10
+              });
+            } catch (error) {
+              console.error(error);
+              resultMessage('Sorry, deine Zahlung konnte nicht verarbeitet werden.<br><br>' + (error && error.message ? error.message : String(error)));
+            }
+          },
+
+          onError: function (error) {
+            showStatus('error', 'PayPal Checkout Fehler: ' + (error && error.message ? error.message : String(error)));
+          },
+
+          onCancel: function () {
+            showStatus('info', 'Die PayPal-Zahlung wurde abgebrochen.');
+          }
+        }).render('#paypal-button-container');
+      } catch (error) {
+        showStatus('error', error && error.message ? error.message : String(error));
+      }
+    }
+
+    initCheckout();
+  </script>
+</body>
+</html>

@@ -28,18 +28,66 @@
       },
       {
         "comment": "",
-        "key": "Filter",
+        "key": "Geschlecht",
         "location": {
-          "startingColumn": 18,
-          "startingLine": 45
+          "startingColumn": 20,
+          "startingLine": 94
         }
       },
       {
         "comment": "",
-        "key": "Geschlecht",
+        "key": "Ort suchen",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 102
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beruf suchen",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 107
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sternzeichen",
         "location": {
           "startingColumn": 20,
-          "startingLine": 72
+          "startingLine": 112
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bindungsstil",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 119
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nur verifizierte Profile",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 126
+        }
+      },
+      {
+        "comment": "",
+        "key": "Filter",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Zuruecksetzen",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 49
         }
       },
       {
@@ -47,7 +95,15 @@
         "key": "Alter: %lld-%lld",
         "location": {
           "startingColumn": 22,
-          "startingLine": 49
+          "startingLine": 56
+        }
+      },
+      {
+        "comment": "",
+        "key": "Groesse: %lld-%lld cm",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 71
         }
       },
       {
@@ -55,7 +111,7 @@
         "key": "Entfernung bis %lld km",
         "location": {
           "startingColumn": 22,
-          "startingLine": 64
+          "startingLine": 86
         }
       },
       {
@@ -63,7 +119,55 @@
         "key": "Alle",
         "location": {
           "startingColumn": 22,
-          "startingLine": 73
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alle",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 113
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alle",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 120
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hobbies",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 129
+        }
+      },
+      {
+        "comment": "",
+        "key": "Charaktereigenschaften",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 142
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld cm · %@ · %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 186
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ · %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 190
         }
       },
       {
@@ -71,7 +175,7 @@
         "key": "Profil ansehen",
         "location": {
           "startingColumn": 22,
-          "startingLine": 117
+          "startingLine": 199
         }
       },
       {
@@ -79,7 +183,7 @@
         "key": "%@, %lld",
         "location": {
           "startingColumn": 26,
-          "startingLine": 100
+          "startingLine": 174
         }
       },
       {
@@ -87,7 +191,7 @@
         "key": "%lld km",
         "location": {
           "startingColumn": 26,
-          "startingLine": 103
+          "startingLine": 177
         }
       }
     ]

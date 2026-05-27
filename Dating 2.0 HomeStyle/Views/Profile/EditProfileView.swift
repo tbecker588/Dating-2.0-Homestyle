@@ -21,6 +21,8 @@ struct EditProfileView: View {
                     }
                 }
 
+                TextField("Ich suche … (z.B. feste Beziehung, Freundschaft, Abenteuer)", text: $viewModel.searchingFor)
+
                 Picker("Bevorzugter Kontakt", selection: $viewModel.preferredContact) {
                     ForEach(UserProfile.ContactMethod.allCases) { method in
                         Text(method.title).tag(method)
@@ -28,15 +30,23 @@ struct EditProfileView: View {
                 }
 
                 TextField("Beruf", text: $viewModel.occupation)
+            }
 
-                Picker("Bindungsstil", selection: $viewModel.attachmentStyle) {
-                    ForEach(AttachmentStyle.allCases) { style in
-                        Text(style.title).tag(style)
+            Section("Interessen") {
+                LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
+                    ForEach(InterestOption.allCases) { interest in
+                        SelectableChip(
+                            title: interest.title,
+                            isSelected: viewModel.selectedInterests.contains(interest),
+                            activeColor: .indigo
+                        ) {
+                            viewModel.toggleInterest(interest)
+                        }
                     }
                 }
             }
 
-            Section("Hobbies (mind. 5, max. 10)") {
+            Section("Hobbies (mind. 3, max. 6)") {
                 LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
                     ForEach(HobbyOption.allCases) { hobby in
                         SelectableChip(
@@ -49,12 +59,12 @@ struct EditProfileView: View {
                     }
                 }
 
-                Text("Ausgewaehlt: \(viewModel.selectedHobbies.count)/10")
+                Text("Ausgewaehlt: \(viewModel.selectedHobbies.count)/6")
                     .font(.footnote)
-                    .foregroundStyle((5...10).contains(viewModel.selectedHobbies.count) ? .green : .secondary)
+                    .foregroundStyle((3...6).contains(viewModel.selectedHobbies.count) ? .green : .secondary)
             }
 
-            Section("Charaktereigenschaften (max. 5)") {
+            Section("Charaktereigenschaften (mind. 3, max. 6)") {
                 LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
                     ForEach(PersonalityTrait.allCases) { trait in
                         SelectableChip(
@@ -67,9 +77,9 @@ struct EditProfileView: View {
                     }
                 }
 
-                Text("Ausgewaehlt: \(viewModel.selectedPersonalityTraits.count)/5")
+                Text("Ausgewaehlt: \(viewModel.selectedPersonalityTraits.count)/6")
                     .font(.footnote)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle((3...6).contains(viewModel.selectedPersonalityTraits.count) ? .green : .secondary)
             }
 
             Section("Beschreibung") {
@@ -135,6 +145,6 @@ private struct SelectableChip: View {
 
 #Preview {
     NavigationStack {
-        EditProfileView(profile: MockProfiles.currentUser) { _ in }
+        EditProfileView(profile: UserProfile(id: UUID(), name: "Vorschau", age: 30, city: "Hamburg", gender: .male, seekingGender: .female, searchingFor: "Freundschaft", bio: "Vorschauprofil", interests: [], hobbies: [], personalityTraits: [], occupation: "", photoSystemName: "person.crop.square.fill", verificationStatus: .verified, distanceKm: 0)) { _ in }
     }
 }

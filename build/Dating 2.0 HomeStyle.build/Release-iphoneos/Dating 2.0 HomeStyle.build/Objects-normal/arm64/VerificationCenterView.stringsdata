@@ -1,0 +1,112 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Profile/VerificationCenterView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Verifizierung",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 125
+        }
+      },
+      {
+        "comment": "",
+        "key": "Benoetigte Bilder",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 49
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hinweis",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "Automatische Vorpruefung",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bitte lade Vorderseite, Rueckseite, ein zusaetzliches Foto mit sichtbarem Hologramm und ein Selfie hoch. Wenn die automatische Pruefung erfolgreich ist, wird dein Profil direkt verifiziert. Stichproben und Rueckfragen durch den Admin sind weiterhin moeglich.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verifizierung absenden",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 105
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bitte alle 4 Bilder hochladen",
+        "location": {
+          "startingColumn": 77,
+          "startingLine": 105
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verifizierung wird gesendet",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 113
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bitte schliesse deine Verifizierung innerhalb von 24 Stunden ab, um eine Loeschung deines Accounts zu verhindern.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 217
+        }
+      },
+      {
+        "comment": "",
+        "key": "Abbrechen loescht alle bisher aufgenommenen Bilder und setzt die Verifizierung in dieser Ansicht komplett zurueck.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 223
+        }
+      },
+      {
+        "comment": "",
+        "key": "Aktueller Status",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 194
+        }
+      },
+      {
+        "comment": "",
+        "key": "Abbrechen",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 200
+        }
+      },
+      {
+        "comment": "",
+        "key": "Noch kein Bild ausgewaehlt",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 293
+        }
+      }
+    ]
+  },
+  "version": 1
+}

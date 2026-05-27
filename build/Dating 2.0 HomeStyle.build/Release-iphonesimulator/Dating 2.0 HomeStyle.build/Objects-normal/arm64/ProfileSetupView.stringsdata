@@ -4,10 +4,18 @@
     "Localizable": [
       {
         "comment": "",
+        "key": "Profil bearbeiten",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 164
+        }
+      },
+      {
+        "comment": "",
         "key": "Profil erstellen",
         "location": {
-          "startingColumn": 30,
-          "startingLine": 109
+          "startingColumn": 75,
+          "startingLine": 164
         }
       },
       {
@@ -15,7 +23,7 @@
         "key": "Bilder",
         "location": {
           "startingColumn": 25,
-          "startingLine": 18
+          "startingLine": 25
         }
       },
       {
@@ -23,23 +31,39 @@
         "key": "Persoenliche Pflichtdaten",
         "location": {
           "startingColumn": 25,
-          "startingLine": 33
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bearbeitbare Profilangaben",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 78
         }
       },
       {
         "comment": "",
         "key": "Matching",
         "location": {
-          "startingColumn": 25,
-          "startingLine": 51
+          "startingColumn": 79,
+          "startingLine": 78
         }
       },
       {
         "comment": "",
-        "key": "Hobbys (genau 5 auswaehlen)",
+        "key": "Hobbys (mind. 5, max. 10)",
         "location": {
           "startingColumn": 25,
-          "startingLine": 64
+          "startingLine": 103
+        }
+      },
+      {
+        "comment": "",
+        "key": "Charaktereigenschaften (max. 5)",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 119
         }
       },
       {
@@ -47,7 +71,7 @@
         "key": "Persoenliche Beschreibung",
         "location": {
           "startingColumn": 25,
-          "startingLine": 80
+          "startingLine": 135
         }
       },
       {
@@ -55,7 +79,7 @@
         "key": "Wichtige Hinweise",
         "location": {
           "startingColumn": 25,
-          "startingLine": 91
+          "startingLine": 146
         }
       },
       {
@@ -63,7 +87,7 @@
         "key": "Mindestens 3, maximal 8 Bilder. KI-generierte Bilder sind nicht erlaubt.",
         "location": {
           "startingColumn": 26,
-          "startingLine": 26
+          "startingLine": 33
         }
       },
       {
@@ -71,7 +95,7 @@
         "key": "Ausgewaehlt: %lld/8",
         "location": {
           "startingColumn": 26,
-          "startingLine": 29
+          "startingLine": 36
         }
       },
       {
@@ -79,7 +103,7 @@
         "key": "Bilder waehlen",
         "location": {
           "startingColumn": 31,
-          "startingLine": 24
+          "startingLine": 31
         }
       },
       {
@@ -87,7 +111,7 @@
         "key": "Vorname",
         "location": {
           "startingColumn": 31,
-          "startingLine": 34
+          "startingLine": 42
         }
       },
       {
@@ -95,7 +119,7 @@
         "key": "Name",
         "location": {
           "startingColumn": 31,
-          "startingLine": 35
+          "startingLine": 44
         }
       },
       {
@@ -103,7 +127,7 @@
         "key": "E-Mail",
         "location": {
           "startingColumn": 31,
-          "startingLine": 36
+          "startingLine": 46
         }
       },
       {
@@ -111,7 +135,7 @@
         "key": "Telefonnummer",
         "location": {
           "startingColumn": 31,
-          "startingLine": 39
+          "startingLine": 50
         }
       },
       {
@@ -119,7 +143,7 @@
         "key": "Groesse: %lld cm",
         "location": {
           "startingColumn": 29,
-          "startingLine": 41
+          "startingLine": 53
         }
       },
       {
@@ -127,7 +151,7 @@
         "key": "Gewicht: %lld kg",
         "location": {
           "startingColumn": 29,
-          "startingLine": 42
+          "startingLine": 55
         }
       },
       {
@@ -135,7 +159,7 @@
         "key": "Geburtsdatum",
         "location": {
           "startingColumn": 32,
-          "startingLine": 43
+          "startingLine": 57
         }
       },
       {
@@ -143,7 +167,7 @@
         "key": "Geburtsort",
         "location": {
           "startingColumn": 31,
-          "startingLine": 44
+          "startingLine": 59
         }
       },
       {
@@ -151,7 +175,7 @@
         "key": "PLZ",
         "location": {
           "startingColumn": 31,
-          "startingLine": 45
+          "startingLine": 61
         }
       },
       {
@@ -159,7 +183,7 @@
         "key": "Wohnort",
         "location": {
           "startingColumn": 31,
-          "startingLine": 47
+          "startingLine": 64
         }
       },
       {
@@ -167,7 +191,15 @@
         "key": "Strasse und Hausnummer",
         "location": {
           "startingColumn": 31,
-          "startingLine": 48
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pflichtangaben und Bilder bleiben nach der Registrierung gesperrt. Aenderbar sind nur freiwillige Profilangaben.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 72
         }
       },
       {
@@ -175,7 +207,7 @@
         "key": "Geschlecht",
         "location": {
           "startingColumn": 28,
-          "startingLine": 52
+          "startingLine": 79
         }
       },
       {
@@ -183,7 +215,39 @@
         "key": "Gesuchtes Geschlecht",
         "location": {
           "startingColumn": 28,
-          "startingLine": 57
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bevorzugter Kontakt",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beruf",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bindungsstil",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ausgewaehlt: %lld/10",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 114
         }
       },
       {
@@ -191,7 +255,7 @@
         "key": "Ausgewaehlt: %lld/5",
         "location": {
           "startingColumn": 26,
-          "startingLine": 75
+          "startingLine": 130
         }
       },
       {
@@ -199,7 +263,7 @@
         "key": "Beschreibe dich (max. 1000 Zeichen)",
         "location": {
           "startingColumn": 31,
-          "startingLine": 81
+          "startingLine": 136
         }
       },
       {
@@ -207,7 +271,7 @@
         "key": "Datenspeicherung: Diese Daten werden nicht auf unseren Servern gespeichert, sondern nur lokal auf diesem Endgeraet. Wir stellen lediglich die Plattform bereit.",
         "location": {
           "startingColumn": 26,
-          "startingLine": 94
+          "startingLine": 149
         }
       },
       {
@@ -215,7 +279,7 @@
         "key": "Ich bestaetige: Die hochgeladenen Bilder sind nicht KI-generiert.",
         "location": {
           "startingColumn": 28,
-          "startingLine": 92
+          "startingLine": 147
         }
       },
       {
@@ -223,15 +287,23 @@
         "key": "Ich habe verstanden: Ausweisbezogene Daten werden spaeter verifiziert, fehlerhafte Angaben koennen automatisch korrigiert werden und sind spaeter nur ueber Admin aenderbar.",
         "location": {
           "startingColumn": 28,
-          "startingLine": 93
+          "startingLine": 148
+        }
+      },
+      {
+        "comment": "",
+        "key": "Aenderungen speichern",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 155
         }
       },
       {
         "comment": "",
         "key": "Profil speichern",
         "location": {
-          "startingColumn": 28,
-          "startingLine": 100
+          "startingColumn": 77,
+          "startingLine": 155
         }
       }
     ]

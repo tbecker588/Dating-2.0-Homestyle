@@ -1,0 +1,16 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/AccountVerificationWarningCard.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Verifizierung abschliessen",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 22
+        }
+      }
+    ]
+  },
+  "version": 1
+}

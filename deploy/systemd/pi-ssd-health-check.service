@@ -1,0 +1,12 @@
+[Unit]
+Description=Check SSD health and send mail on warnings
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+Environment=SSD_DISK=/dev/nvme0n1
+ExecStart=/usr/local/bin/pi-ssd-health-check.sh
+
+[Install]
+WantedBy=multi-user.target

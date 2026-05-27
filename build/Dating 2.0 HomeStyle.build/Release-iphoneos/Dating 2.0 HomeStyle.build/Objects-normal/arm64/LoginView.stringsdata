@@ -1,0 +1,72 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Auth/LoginView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Bestehendes Konto erkannt.",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "Noch kein Konto vorhanden. Bitte registrieren.",
+        "location": {
+          "startingColumn": 72,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "Anmeldung",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 20
+        }
+      },
+      {
+        "comment": "",
+        "key": "Mit Zugangsdaten anmelden oder neu registrieren",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "E-Mail",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "Passwort",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "Anmelden",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Registrieren",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 66
+        }
+      }
+    ]
+  },
+  "version": 1
+}

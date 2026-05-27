@@ -1,0 +1,9 @@
+[Unit]
+Description=Send daily Pi backup email report
+After=network-online.target pi-restore-check.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/bin/pi-backup-email-report.sh

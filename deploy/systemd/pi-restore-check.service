@@ -1,0 +1,9 @@
+[Unit]
+Description=Verify latest Time Capsule backup set
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/bin/pi-restore-check.sh

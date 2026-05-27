@@ -1,10 +1,20 @@
 import SwiftUI
+import UIKit
 
 struct SearchView: View {
-    @StateObject private var viewModel: SearchViewModel
+    let profiles: [UserProfile]
+    let requiredGender: Gender
+    let currentUserVerificationStatus: VerificationStatus
 
-    init(profiles: [UserProfile]) {
-        _viewModel = StateObject(wrappedValue: SearchViewModel(profiles: profiles))
+    @StateObject private var viewModel: SearchViewModel
+    @State private var isFilterExpanded = false
+    @State private var filterSaved = false
+
+    init(profiles: [UserProfile], requiredGender: Gender, currentUserVerificationStatus: VerificationStatus) {
+        self.profiles = profiles
+        self.requiredGender = requiredGender
+        self.currentUserVerificationStatus = currentUserVerificationStatus
+        _viewModel = StateObject(wrappedValue: SearchViewModel(profiles: profiles, requiredGender: requiredGender))
     }
 
     var body: some View {
@@ -23,7 +33,7 @@ struct SearchView: View {
                     LazyVStack(spacing: 14) {
                         ForEach(viewModel.filteredProfiles) { profile in
                             NavigationLink {
-                                ProfileDetailView(profile: profile)
+                                ProfileDetailView(profile: profile, currentUserVerificationStatus: currentUserVerificationStatus)
                             } label: {
                                 ProfileCardView(profile: profile)
                             }
@@ -38,117 +48,183 @@ struct SearchView: View {
         }
         .navigationTitle("Singles entdecken")
         .background(Color(.systemGroupedBackground))
+        .onAppear {
+            viewModel.setProfiles(profiles)
+        }
+        .onChange(of: profiles) { _, newProfiles in
+            viewModel.setProfiles(newProfiles)
+        }
+    }
+
+    private var activeFilterCount: Int {
+        var n = 0
+        if viewModel.minAge != 15 || viewModel.maxAge != 70          { n += 1 }
+        if viewModel.minHeightCm != 140 || viewModel.maxHeightCm != 220 { n += 1 }
+        if viewModel.maxDistanceKm != 200                            { n += 1 }
+        if viewModel.selectedZodiacSign != nil                       { n += 1 }
+        if !viewModel.cityQuery.isEmpty                              { n += 1 }
+        if !viewModel.occupationQuery.isEmpty                        { n += 1 }
+        if viewModel.verifiedOnly                                    { n += 1 }
+        if !viewModel.selectedHobbies.isEmpty                        { n += 1 }
+        if !viewModel.selectedTraits.isEmpty                         { n += 1 }
+        return n
     }
 
     private var filterSection: some View {
         VStack(alignment: .leading, spacing: 10) {
-            HStack {
-                Text("Filter")
-                    .font(.headline)
-                Spacer()
-                Button("Zuruecksetzen") {
-                    viewModel.resetFilters()
+
+            // ── Einklappbarer Header ──────────────────────────────────
+            Button {
+                withAnimation(.spring(response: 0.35, dampingFraction: 0.8)) {
+                    isFilterExpanded.toggle()
                 }
-                .font(.subheadline.weight(.semibold))
-            }
-
-            VStack(alignment: .leading, spacing: 8) {
-                Text("Alter: \(viewModel.minAge)-\(viewModel.maxAge)")
-                    .font(.subheadline)
-                HStack {
-                    Slider(value: Binding(
-                        get: { Double(viewModel.minAge) },
-                        set: { viewModel.minAge = Int($0) }
-                    ), in: 18...Double(viewModel.maxAge), step: 1)
-                    Slider(value: Binding(
-                        get: { Double(viewModel.maxAge) },
-                        set: { viewModel.maxAge = Int($0) }
-                    ), in: Double(viewModel.minAge)...70, step: 1)
-                }
-            }
-
-            VStack(alignment: .leading, spacing: 8) {
-                Text("Groesse: \(viewModel.minHeightCm)-\(viewModel.maxHeightCm) cm")
-                    .font(.subheadline)
-                HStack {
-                    Slider(value: Binding(
-                        get: { Double(viewModel.minHeightCm) },
-                        set: { viewModel.minHeightCm = Int($0) }
-                    ), in: 140...Double(viewModel.maxHeightCm), step: 1)
-                    Slider(value: Binding(
-                        get: { Double(viewModel.maxHeightCm) },
-                        set: { viewModel.maxHeightCm = Int($0) }
-                    ), in: Double(viewModel.minHeightCm)...220, step: 1)
-                }
-            }
-
-            VStack(alignment: .leading, spacing: 8) {
-                Text("Entfernung bis \(viewModel.maxDistanceKm) km")
-                    .font(.subheadline)
-                Slider(value: Binding(
-                    get: { Double(viewModel.maxDistanceKm) },
-                    set: { viewModel.maxDistanceKm = Int($0) }
-                ), in: 1...200, step: 1)
-            }
-
-            Picker("Geschlecht", selection: $viewModel.selectedGender) {
-                Text("Alle").tag(Gender?.none)
-                ForEach(Gender.allCases) { gender in
-                    Text(gender.title).tag(Optional(gender))
-                }
-            }
-            .pickerStyle(.segmented)
-
-            TextField("Ort suchen", text: $viewModel.cityQuery)
-                .textInputAutocapitalization(.words)
-                .padding(12)
-                .background(Color(.systemBackground), in: RoundedRectangle(cornerRadius: 12))
-
-            TextField("Beruf suchen", text: $viewModel.occupationQuery)
-                .textInputAutocapitalization(.words)
-                .padding(12)
-                .background(Color(.systemBackground), in: RoundedRectangle(cornerRadius: 12))
-
-            Picker("Sternzeichen", selection: $viewModel.selectedZodiacSign) {
-                Text("Alle").tag(String?.none)
-                ForEach(viewModel.availableZodiacSigns, id: \.self) { sign in
-                    Text(sign).tag(Optional(sign))
-                }
-            }
-
-            Picker("Bindungsstil", selection: $viewModel.selectedAttachmentStyle) {
-                Text("Alle").tag(AttachmentStyle?.none)
-                ForEach(AttachmentStyle.allCases) { style in
-                    Text(style.title).tag(Optional(style))
-                }
-            }
-
-            Toggle("Nur verifizierte Profile", isOn: $viewModel.verifiedOnly)
-
-            VStack(alignment: .leading, spacing: 8) {
-                Text("Hobbies")
-                    .font(.subheadline)
-                ChipGrid(
-                    titles: HobbyOption.allCases.map(\.title),
-                    selectedTitles: Set(viewModel.selectedHobbies.map(\.title)),
-                    onTap: { title in
-                        guard let hobby = HobbyOption.allCases.first(where: { $0.title == title }) else { return }
-                        viewModel.toggleHobby(hobby)
+            } label: {
+                HStack(spacing: 8) {
+                    Text("Filter")
+                        .font(.headline)
+                        .foregroundStyle(.primary)
+                    Spacer()
+                    if !isFilterExpanded && activeFilterCount > 0 {
+                        Text("\(activeFilterCount) aktiv")
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.white)
+                            .padding(.vertical, 3)
+                            .padding(.horizontal, 8)
+                            .background(Color.teal, in: Capsule())
                     }
-                )
+                    Image(systemName: isFilterExpanded ? "chevron.up" : "chevron.down")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(.secondary)
+                }
             }
+            .buttonStyle(.plain)
 
-            VStack(alignment: .leading, spacing: 8) {
-                Text("Charaktereigenschaften")
-                    .font(.subheadline)
-                ChipGrid(
-                    titles: PersonalityTrait.allCases.map(\.title),
-                    selectedTitles: Set(viewModel.selectedTraits.map(\.title)),
-                    onTap: { title in
-                        guard let trait = PersonalityTrait.allCases.first(where: { $0.title == title }) else { return }
-                        viewModel.toggleTrait(trait)
+            // ── Filterinhalt ──────────────────────────────────────────
+            if isFilterExpanded {
+
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Alter: \(viewModel.minAge)–\(viewModel.maxAge)")
+                        .font(.subheadline)
+                    HStack {
+                        Slider(value: Binding(
+                            get: { Double(viewModel.minAge) },
+                            set: { viewModel.minAge = Int($0) }
+                        ), in: 15...Double(viewModel.maxAge), step: 1)
+                        Slider(value: Binding(
+                            get: { Double(viewModel.maxAge) },
+                            set: { viewModel.maxAge = Int($0) }
+                        ), in: Double(viewModel.minAge)...70, step: 1)
                     }
-                )
+                }
+
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Größe: \(viewModel.minHeightCm)–\(viewModel.maxHeightCm) cm")
+                        .font(.subheadline)
+                    HStack {
+                        Slider(value: Binding(
+                            get: { Double(viewModel.minHeightCm) },
+                            set: { viewModel.minHeightCm = Int($0) }
+                        ), in: 140...Double(viewModel.maxHeightCm), step: 1)
+                        Slider(value: Binding(
+                            get: { Double(viewModel.maxHeightCm) },
+                            set: { viewModel.maxHeightCm = Int($0) }
+                        ), in: Double(viewModel.minHeightCm)...220, step: 1)
+                    }
+                }
+
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Entfernung bis \(viewModel.maxDistanceKm) km")
+                        .font(.subheadline)
+                    Slider(value: Binding(
+                        get: { Double(viewModel.maxDistanceKm) },
+                        set: { viewModel.maxDistanceKm = Int($0) }
+                    ), in: 1...200, step: 1)
+                }
+
+                HStack {
+                    Text("Angezeigt")
+                        .font(.subheadline)
+                    Spacer()
+                    Text(viewModel.requiredGender.title)
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Color(red: 0.90, green: 0.22, blue: 0.38))
+                        .padding(.vertical, 6)
+                        .padding(.horizontal, 10)
+                        .background(Color(red: 0.90, green: 0.22, blue: 0.38).opacity(0.10), in: Capsule())
+                }
+
+                TextField("Ort suchen", text: $viewModel.cityQuery)
+                    .textInputAutocapitalization(.words)
+                    .padding(12)
+                    .background(Color(.systemBackground), in: RoundedRectangle(cornerRadius: 12))
+
+                TextField("Beruf suchen", text: $viewModel.occupationQuery)
+                    .textInputAutocapitalization(.words)
+                    .padding(12)
+                    .background(Color(.systemBackground), in: RoundedRectangle(cornerRadius: 12))
+
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Sternzeichen")
+                        .font(.subheadline)
+                    ZodiacTileGrid(selectedSign: $viewModel.selectedZodiacSign)
+                }
+
+                Toggle("Nur verifizierte Profile", isOn: $viewModel.verifiedOnly)
+
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Hobbies")
+                        .font(.subheadline)
+                    ChipGrid(
+                        titles: HobbyOption.allCases.map(\.title),
+                        selectedTitles: Set(viewModel.selectedHobbies.map(\.title)),
+                        onTap: { title in
+                            guard let hobby = HobbyOption.allCases.first(where: { $0.title == title }) else { return }
+                            viewModel.toggleHobby(hobby)
+                        }
+                    )
+                }
+
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Charaktereigenschaften")
+                        .font(.subheadline)
+                    ChipGrid(
+                        titles: PersonalityTrait.allCases.map(\.title),
+                        selectedTitles: Set(viewModel.selectedTraits.map(\.title)),
+                        onTap: { title in
+                            guard let trait = PersonalityTrait.allCases.first(where: { $0.title == title }) else { return }
+                            viewModel.toggleTrait(trait)
+                        }
+                    )
+                }
+
+                // ── Aktionsleiste ─────────────────────────────────────
+                HStack {
+                    Button("Zurücksetzen") {
+                        viewModel.resetFilters()
+                        filterSaved = false
+                    }
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(.red)
+
+                    Spacer()
+
+                    Button {
+                        viewModel.saveFilters()
+                        filterSaved = true
+                        Task {
+                            try? await Task.sleep(for: .seconds(2))
+                            filterSaved = false
+                        }
+                    } label: {
+                        Label(
+                            filterSaved ? "Gespeichert" : "Speichern",
+                            systemImage: filterSaved ? "checkmark.circle.fill" : "square.and.arrow.down"
+                        )
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(filterSaved ? .green : .teal)
+                        .contentTransition(.symbolEffect(.replace))
+                    }
+                }
             }
         }
         .padding(14)
@@ -158,52 +234,115 @@ struct SearchView: View {
 
 private struct ProfileCardView: View {
     let profile: UserProfile
+    @State private var localImage: UIImage?
 
     var body: some View {
-        HStack(alignment: .top, spacing: 12) {
-            Image(systemName: profile.photoSystemName)
-                .resizable()
-                .scaledToFit()
-                .frame(width: 72, height: 72)
-                .padding(8)
-                .foregroundStyle(.white)
-                .background(Color.teal.gradient, in: RoundedRectangle(cornerRadius: 14))
+        ZStack(alignment: .bottomLeading) {
+            Group {
+                if let localImage {
+                    Image(uiImage: localImage)
+                        .resizable()
+                        .scaledToFill()
+                } else if let remoteImageURL = URL(string: profile.remoteImageURL), !profile.remoteImageURL.isEmpty {
+                    AsyncImage(url: remoteImageURL) { phase in
+                        if let image = phase.image {
+                            image
+                                .resizable()
+                                .scaledToFill()
+                        } else {
+                            fallbackArtwork
+                        }
+                    }
+                } else {
+                    fallbackArtwork
+                }
+            }
+            .frame(maxWidth: .infinity)
+            .frame(height: 300)
+            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
 
-            VStack(alignment: .leading, spacing: 6) {
+            LinearGradient(
+                colors: [Color.clear, Color.black.opacity(0.10), Color.black.opacity(0.72)],
+                startPoint: .top,
+                endPoint: .bottom
+            )
+            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+
+            VStack(alignment: .leading, spacing: 10) {
                 HStack {
-                    Text("\(profile.name), \(profile.age)")
-                        .font(.headline)
+                    statusBadge(title: profile.verificationStatus.title, tint: profile.verificationStatus == .verified ? .green : .orange)
                     Spacer()
-                    Text("\(profile.distanceKm) km")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
+                    statusBadge(title: "\(profile.distanceKm) km", tint: .white.opacity(0.22))
                 }
 
-                Text(profile.city)
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("\(profile.firstName.isEmpty ? profile.name : profile.firstName), \(profile.age)")
+                        .font(.title3.weight(.bold))
+                        .foregroundStyle(.white)
+                    Text("\(profile.city) · \(profile.heightCm) cm · \(profile.weightKg) kg · \(profile.zodiacSign)")
+                        .font(.subheadline)
+                        .foregroundStyle(.white.opacity(0.88))
+                    Text(profile.searchingFor.isEmpty ? profile.shortDescription : profile.searchingFor)
+                        .font(.footnote)
+                        .foregroundStyle(.white.opacity(0.88))
+                        .lineLimit(2)
+                }
 
-                Text("\(profile.heightCm) cm · \(profile.zodiacSign) · \(profile.occupation)")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-
-                Text("\(profile.attachmentStyle.title) · \(profile.verificationStatus.title)")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-
-                Text(profile.shortDescription)
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-                    .lineLimit(2)
+                HStack(spacing: 8) {
+                    miniPill(text: profile.gender.title)
+                    if !profile.occupation.isEmpty {
+                        miniPill(text: profile.occupation)
+                    }
+                }
 
                 Text("Profil ansehen")
                     .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(.teal)
-                    .padding(.top, 2)
+                    .foregroundStyle(.white)
             }
+            .padding(18)
         }
-        .padding(14)
-        .background(Color(.systemBackground), in: RoundedRectangle(cornerRadius: 18))
+        .overlay(
+            RoundedRectangle(cornerRadius: 28, style: .continuous)
+                .stroke(Color.white.opacity(0.32), lineWidth: 1)
+        )
+        .shadow(color: Color.black.opacity(0.10), radius: 16, x: 0, y: 10)
+        .onAppear {
+            localImage = LocalProfileStorage().loadFirstImage(for: profile)
+        }
+    }
+
+    private func statusBadge(title: String, tint: Color) -> some View {
+        Text(title)
+            .font(.caption.weight(.bold))
+            .foregroundStyle(.white)
+            .padding(.vertical, 6)
+            .padding(.horizontal, 10)
+            .background(tint, in: Capsule())
+    }
+
+    private var fallbackArtwork: some View {
+        ZStack {
+            LinearGradient(
+                colors: [Color.teal, Color.mint, Color.cyan.opacity(0.8)],
+                startPoint: .topLeading,
+                endPoint: .bottomTrailing
+            )
+
+            Image(systemName: profile.photoSystemName)
+                .resizable()
+                .scaledToFit()
+                .foregroundStyle(.white.opacity(0.96))
+                .padding(34)
+        }
+    }
+
+    private func miniPill(text: String) -> some View {
+        Text(text)
+            .font(.caption.weight(.semibold))
+            .foregroundStyle(.white)
+            .padding(.vertical, 5)
+            .padding(.horizontal, 9)
+            .background(Color.white.opacity(0.18), in: Capsule())
     }
 }
 
@@ -238,8 +377,67 @@ private struct ChipGrid: View {
     }
 }
 
+private struct ZodiacTileGrid: View {
+    @Binding var selectedSign: String?
+
+    var body: some View {
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: 68), spacing: 8)], spacing: 8) {
+            // „Alle"-Kachel
+            Button {
+                selectedSign = nil
+            } label: {
+                VStack(spacing: 4) {
+                    Text("✦")
+                        .font(.title3)
+                    Text("Alle")
+                        .font(.caption2.weight(.medium))
+                        .lineLimit(1)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 8)
+                .background(
+                    selectedSign == nil ? Color.teal.opacity(0.18) : Color(.systemBackground),
+                    in: RoundedRectangle(cornerRadius: 10)
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: 10)
+                        .stroke(selectedSign == nil ? Color.teal : Color.clear, lineWidth: 1.2)
+                )
+            }
+            .buttonStyle(.plain)
+
+            ForEach(SearchViewModel.allZodiacSigns, id: \.name) { sign in
+                let isSelected = selectedSign == sign.name
+                Button {
+                    selectedSign = isSelected ? nil : sign.name
+                } label: {
+                    VStack(spacing: 4) {
+                        Text(sign.symbol)
+                            .font(.title3)
+                        Text(sign.name)
+                            .font(.caption2.weight(.medium))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.8)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 8)
+                    .background(
+                        isSelected ? Color.teal.opacity(0.18) : Color(.systemBackground),
+                        in: RoundedRectangle(cornerRadius: 10)
+                    )
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 10)
+                            .stroke(isSelected ? Color.teal : Color.clear, lineWidth: 1.2)
+                    )
+                }
+                .buttonStyle(.plain)
+            }
+        }
+    }
+}
+
 #Preview {
     NavigationStack {
-        SearchView(profiles: MockProfiles.singles)
+        SearchView(profiles: [UserProfile(id: UUID(), name: "Vorschau", age: 30, city: "Hamburg", gender: .female, seekingGender: .male, searchingFor: "Freundschaft", bio: "Vorschauprofil", interests: [], hobbies: [], personalityTraits: [], occupation: "", photoSystemName: "person.crop.square.fill", verificationStatus: .verified, distanceKm: 12)], requiredGender: .female, currentUserVerificationStatus: .verified)
     }
 }

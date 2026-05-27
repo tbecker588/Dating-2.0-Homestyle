@@ -1,0 +1,40 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/MainTabView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Home",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Suche",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chats",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 53
+        }
+      },
+      {
+        "comment": "",
+        "key": "Profil",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 61
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=Monthly reminder to refresh the SD fallback card
+
+[Timer]
+OnCalendar=*-*-01 10:00:00
+Persistent=true
+Unit=pi-sd-refresh-reminder.service
+
+[Install]
+WantedBy=timers.target

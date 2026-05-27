@@ -7,7 +7,7 @@
         "key": "Mein Profil",
         "location": {
           "startingColumn": 26,
-          "startingLine": 45
+          "startingLine": 112
         }
       },
       {
@@ -15,15 +15,47 @@
         "key": "%@, %lld",
         "location": {
           "startingColumn": 22,
-          "startingLine": 17
+          "startingLine": 28
         }
       },
       {
         "comment": "",
-        "key": "Interessen",
+        "key": "%lld cm · %@ · %@",
         "location": {
           "startingColumn": 26,
-          "startingLine": 29
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bindungsstil: %@",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pflichtdaten sind gesperrt",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bearbeitbar sind nur freiwillige Angaben wie Beschreibung, Hobbies, Charaktereigenschaften, Beruf, Bindungsstil und bevorzugter Kontakt.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Charaktereigenschaften",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 72
         }
       },
       {
@@ -31,7 +63,47 @@
         "key": "• %@",
         "location": {
           "startingColumn": 30,
-          "startingLine": 32
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "Interessen",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "• %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hobbies",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "• %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 99
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bearbeiten",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 115
         }
       }
     ]

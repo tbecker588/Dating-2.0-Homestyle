@@ -1,0 +1,184 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Home/HomeDashboardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Bitte zuerst oben die Anmeldekachel druecken und registrieren oder mit Zugangsdaten anmelden.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Archiv",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 126
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dating 2.0",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 148
+        }
+      },
+      {
+        "comment": "",
+        "key": "Home",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 151
+        }
+      },
+      {
+        "comment": "",
+        "key": "Style",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 154
+        }
+      },
+      {
+        "comment": "",
+        "key": "Papierkorb",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 170
+        }
+      },
+      {
+        "comment": "",
+        "key": "Logout",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 197
+        }
+      },
+      {
+        "comment": "",
+        "key": "Login",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 197
+        }
+      },
+      {
+        "comment": "",
+        "key": "Eingeloggt",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 191
+        }
+      },
+      {
+        "comment": "",
+        "key": "Login / Registrierung",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 191
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ • %@ • tippen zum Logout",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nicht angemeldet - tippen zum Einloggen",
+        "location": {
+          "startingColumn": 185,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Neue Matches, klarer Fokus",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 242
+        }
+      },
+      {
+        "comment": "",
+        "key": "Entdecke Singles, verwalte Freigaben und halte dein Profil aktuell.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 244
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld Singles",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 248
+        }
+      },
+      {
+        "comment": "",
+        "key": "Aktiv",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 249
+        }
+      },
+      {
+        "comment": "",
+        "key": "Offline",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 249
+        }
+      },
+      {
+        "comment": "",
+        "key": "Heute spannend",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 330
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld Picks",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 333
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tom's Software 2.0",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 469
+        }
+      },
+      {
+        "comment": "",
+        "key": "© 2026 Alle Rechte vorbehalten",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 472
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@, %lld",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 623
+        }
+      }
+    ]
+  },
+  "version": 1
+}

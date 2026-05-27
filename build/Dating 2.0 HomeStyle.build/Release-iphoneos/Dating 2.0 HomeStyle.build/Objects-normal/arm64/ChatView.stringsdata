@@ -1,0 +1,88 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Chat/ChatView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Kontaktmöglichkeit: ",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 21
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kontaktanfrage laeuft. 1 Token ist fuer diese Anfrage reserviert.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kontaktdaten bleiben privat, bis beide eine Kontaktanfrage bestaetigen.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 44
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ablehnen",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kontaktdaten freigeben",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kontaktdaten anfragen - 1 Token",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 104
+        }
+      },
+      {
+        "comment": "",
+        "key": "Token kaufen",
+        "location": {
+          "startingColumn": 104,
+          "startingLine": 104
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nachrichten werden geladen",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nachricht schreiben",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 181
+        }
+      },
+      {
+        "comment": "",
+        "key": "Senden",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 185
+        }
+      }
+    ]
+  },
+  "version": 1
+}

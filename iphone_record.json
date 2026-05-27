@@ -1,0 +1,77 @@
+{
+  "accountStatus": "active",
+  "age": 54,
+  "authUserId": "k5z31tf02rm03s3",
+  "bio": "Ich bin ein Mensch, der Dinge wirklich verstehen will und nicht einfach nur oberflächlich konsumiert. Technik fasziniert mich, besonders wenn ich sie selbst aufbauen, verbessern oder kontrollieren kann. Ich arbeite als Servicetechniker im Bereich Präzisionsmesstechnik und bewege mich täglich zwischen Mechanik, Elektronik, Software und Fehlersuche. Dabei bin ich sehr detailorientiert und merke schnell, wenn etwas logisch keinen Sinn ergibt oder unsauber erklärt wird.\n\nNeben meinem Beruf entwickle ich eigene Apps und Projekte. Mir ist wichtig, dass Dinge nicht nur funktionieren, sondern auch gut aussehen und im Alltag echten Nutzen bringen. Ich denke oft kreativ, gleichzeitig aber sehr praktisch und strukturiert.\n\nEmotional bin ich ein tiefgehender Mensch. Nähe, Ehrlichkeit, Loyalität und echte Verbindung bedeuten mir viel. Wenn ich jemanden liebe oder mich für etwas einsetze, dann ernsthaft und mit ganzem Herzen. Ich reflektiere viel über Menschen, Beziehungen und mein eigenes Verhalten",
+  "chatUnlockedProfileUUIDs": [
+    "866C91C6-3ECD-43B7-80A5-B571EF1614D0"
+  ],
+  "city": "Frickenhausen ",
+  "collectionId": "pbc_2519198957",
+  "collectionName": "Dating2_0",
+  "created": "2026-05-20 18:33:53.048Z",
+  "distanceKm": 0,
+  "firstName": "Thomas",
+  "gender": "male",
+  "hasConfirmedNoAIImages": true,
+  "heightCm": 164,
+  "hobbies": [
+    "autos",
+    "camping",
+    "fernsehen",
+    "handwerken",
+    "kochen",
+    "radfahren",
+    "reisen",
+    "science",
+    "tanzen",
+    "tauchen"
+  ],
+  "id": "w7i6z4ce19u7l21",
+  "interests": [
+    "Familie",
+    "Kulinarik",
+    "Lifestyle",
+    "Reiseplaene",
+    "Tiefe Gespraeche"
+  ],
+  "localPhotoCount": 3,
+  "name": "Thomas Becker",
+  "occupation": "Servicetechniker",
+  "pendingIncomingContactProfileUUIDs": [
+    "EE7D2B82-829F-4801-80D8-447F5EE901C6"
+  ],
+  "pendingOutgoingContactProfileUUIDs": [
+    "866C91C6-3ECD-43B7-80A5-B571EF1614D0"
+  ],
+  "personalityTraits": [
+    "ehrlich",
+    "humorvoll",
+    "loyal",
+    "ruhig",
+    "zuverlaessig"
+  ],
+  "photoSystemName": "person.crop.square.fill",
+  "privateBirthDate": "1972-02-10T19:28:00Z",
+  "privateBirthPlace": "Cottbus",
+  "privateEmail": "tbecker588@gmail.com",
+  "privatePhoneNumber": "4915785957132",
+  "privatePostalCode": "72636",
+  "privatePreferredContact": "phone",
+  "privateStreetAndHouseNumber": "Uhlandstraße 12",
+  "profileUUID": "546338D1-10D0-480A-A71D-401F52769C46",
+  "searchingFor": "Feste Beziehung",
+  "seekingGender": "female",
+  "tokenBalance": 7,
+  "unlockedContactProfileUUIDs": [],
+  "updated": "2026-05-21 16:00:38.558Z",
+  "verificationBackImage": "verification_back_2uo2l4mqz1.jpg",
+  "verificationFrontImage": "verification_front_rwqhif6ew1.jpg",
+  "verificationHologramImage": "verification_hologram_mxol4wfz5k.jpg",
+  "verificationPrecheckDetails": "Ausweis-Vorderseite, Rueckseite, Hologramm-Foto und Selfie haben die automatische Vorpruefung bestanden.",
+  "verificationPrecheckSummary": "Automatische Vorpruefung bestanden.",
+  "verificationSelfieImage": "verification_selfie_c34mveqx4m.jpg",
+  "verificationStatus": "verified",
+  "verificationSubmittedAt": "2026-05-20T19:57:11Z",
+  "weightKg": 81
+}

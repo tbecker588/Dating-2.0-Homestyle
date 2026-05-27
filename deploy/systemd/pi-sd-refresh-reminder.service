@@ -1,0 +1,11 @@
+[Unit]
+Description=Send monthly reminder to refresh the SD fallback card
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/pi-sd-refresh-reminder.sh
+
+[Install]
+WantedBy=multi-user.target

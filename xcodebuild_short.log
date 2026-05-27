@@ -1,0 +1,29 @@
+2026-05-24 01:17:20.708 xcodebuild[32090:10627021] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+{ platform:iOS Simulator, arch:arm64, id:C4DE017F-02F3-45C1-B086-874414FCFEAB, OS:26.4.1, name:iPad (A16) }
+{ platform:iOS Simulator, arch:arm64, id:1A4C221F-4CEE-4BAE-BF4F-3D53887636C0, OS:26.5, name:iPad (A16) }
+{ platform:iOS Simulator, arch:arm64, id:2C9747D0-68B0-4DC8-8F59-1A621D611FF4, OS:26.4.1, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:DEA4391C-C74B-4345-BA28-F39A23EF4974, OS:26.5, name:iPad Air 11-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:D004352B-BCAE-4923-8797-26CEF345C4CB, OS:26.4.1, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:CDB91964-2010-4FDB-A304-D0C8DA3151A3, OS:26.5, name:iPad Air 13-inch (M4) }
+{ platform:iOS Simulator, arch:arm64, id:CB7C2B36-712D-4D73-AE2C-7A3D554FE050, OS:26.4.1, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:8A0970BC-8832-4868-B44C-B3F8C23567B8, OS:26.5, name:iPad Pro 11-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:1DAFAA6B-8B06-45C2-8200-EAEB4DD27E8F, OS:26.4.1, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:22ADA2EA-9F67-4D92-977B-C4E7141A0026, OS:26.5, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:arm64, id:23B3F0FB-88DE-4A80-AC46-041826E8BD99, OS:26.4.1, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:arm64, id:20BCFD35-B607-4DA6-986D-98530579E38A, OS:26.5, name:iPad mini (A17 Pro) }
+{ platform:iOS Simulator, arch:arm64, id:5FB98ABD-7D7F-47EE-8BAC-46A1B5822812, OS:26.4.1, name:iPhone 17 }
+{ platform:iOS Simulator, arch:arm64, id:3222DCFE-3D0A-4F19-BFD6-7117F44D0CBC, OS:26.5, name:iPhone 17 }
+{ platform:iOS Simulator, arch:arm64, id:89944DFC-A324-416F-B0F8-B1E5F340FAD7, OS:26.4.1, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:arm64, id:3E8687AD-6508-429A-8C1C-B6C588FDC63E, OS:26.5, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:arm64, id:50932021-6A13-4513-8EBD-D23EEAB87C73, OS:26.4.1, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:arm64, id:EDCC45F1-63B0-4EFB-A4DC-38811FFE85C7, OS:26.5, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:arm64, id:1A33FB67-1657-4604-89B6-4AD31D3B81EA, OS:26.4.1, name:iPhone 17e }
+{ platform:iOS Simulator, arch:arm64, id:07DD245C-622D-4900-A4F0-B08C5966DBA3, OS:26.5, name:iPhone 17e }
+{ platform:iOS Simulator, arch:arm64, id:CC15B47A-52B1-4A15-9861-59E20FD88BFE, OS:26.4.1, name:iPhone Air }
+{ platform:iOS Simulator, arch:arm64, id:913B2C20-A426-4E9D-8368-68CBD648AB02, OS:26.5, name:iPhone Air }
+{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+{ platform:iOS, arch:arm64, id:00008027-000140360E81802E, name:ipad pro 2 }
+{ platform:iOS, arch:arm64, id:00008027-000C10510E12402E, name:iPad Pro 2 (2) }
+{ platform:iOS, arch:arm64, id:00008150-000D44543C47801C, name:iPhone 17 Pro Max }

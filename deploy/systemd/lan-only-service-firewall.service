@@ -1,0 +1,13 @@
+[Unit]
+Description=Restrict LAN-only services to local subnet clients
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/bin/apply-lan-only-service-firewall.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,9 @@
+[Unit]
+Description=Backup Pi data to Time Capsule
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/bin/pi-backup-to-timecapsule.sh

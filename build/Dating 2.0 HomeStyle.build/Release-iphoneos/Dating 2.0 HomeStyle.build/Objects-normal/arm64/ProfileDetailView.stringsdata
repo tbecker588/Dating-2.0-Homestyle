@@ -1,0 +1,200 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Profile/ProfileDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Oeffentliche Vorschau",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Profil",
+        "location": {
+          "startingColumn": 74,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@, %lld",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ · %@",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 70
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kurzprofil",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 111
+        }
+      },
+      {
+        "comment": "",
+        "key": "Groesse: %lld cm",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 115
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gewicht: %lld kg",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sternzeichen: %@",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 117
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beruf: %@",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 118
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chat und Kontakt erst nach Verifizierung",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kontakt freigegeben",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Freigabe angefragt",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 232
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chat oeffnen",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 161
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chat fuer 2 Token",
+        "location": {
+          "startingColumn": 73,
+          "startingLine": 183
+        }
+      },
+      {
+        "comment": "",
+        "key": "10 Token fuer 5,00 EUR kaufen",
+        "location": {
+          "startingColumn": 95,
+          "startingLine": 183
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ablehnen",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 201
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annehmen",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 209
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kontaktdaten anfragen - 1 Token",
+        "location": {
+          "startingColumn": 72,
+          "startingLine": 259
+        }
+      },
+      {
+        "comment": "",
+        "key": "Token kaufen",
+        "location": {
+          "startingColumn": 108,
+          "startingLine": 259
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ueber mich",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 276
+        }
+      },
+      {
+        "comment": "",
+        "key": "Diese Person hat dir bereits eine Kontaktanfrage geschickt. Bei Annahme werden die Kontaktdaten freigegeben.",
+        "location": {
+          "startingColumn": 79,
+          "startingLine": 314
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ein Chat kostet 2 Token. Fuer die Kontaktanfrage wird 1 Token beim Absenden reserviert. Wenn die andere Person ablehnt, soll der Token wieder frei werden.",
+        "location": {
+          "startingColumn": 192,
+          "startingLine": 314
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / %lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 447
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schliessen",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 432
+        }
+      }
+    ]
+  },
+  "version": 1
+}

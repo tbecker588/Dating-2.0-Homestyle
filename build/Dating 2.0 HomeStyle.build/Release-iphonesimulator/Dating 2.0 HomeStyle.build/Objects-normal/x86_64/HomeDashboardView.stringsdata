@@ -7,7 +7,7 @@
         "key": "Bitte zuerst oben die Anmeldekachel druecken und registrieren oder mit Zugangsdaten anmelden.",
         "location": {
           "startingColumn": 34,
-          "startingLine": 28
+          "startingLine": 29
         }
       },
       {
@@ -15,7 +15,7 @@
         "key": "Archiv",
         "location": {
           "startingColumn": 26,
-          "startingLine": 149
+          "startingLine": 150
         }
       },
       {
@@ -23,7 +23,7 @@
         "key": "Dating 2.0",
         "location": {
           "startingColumn": 26,
-          "startingLine": 171
+          "startingLine": 172
         }
       },
       {
@@ -31,7 +31,7 @@
         "key": "Home",
         "location": {
           "startingColumn": 30,
-          "startingLine": 174
+          "startingLine": 175
         }
       },
       {
@@ -39,7 +39,7 @@
         "key": "Style",
         "location": {
           "startingColumn": 30,
-          "startingLine": 177
+          "startingLine": 178
         }
       },
       {
@@ -47,7 +47,7 @@
         "key": "Papierkorb",
         "location": {
           "startingColumn": 26,
-          "startingLine": 193
+          "startingLine": 194
         }
       },
       {
@@ -55,7 +55,7 @@
         "key": "Angemeldet",
         "location": {
           "startingColumn": 39,
-          "startingLine": 214
+          "startingLine": 215
         }
       },
       {
@@ -63,7 +63,7 @@
         "key": "Anmeldekachel",
         "location": {
           "startingColumn": 54,
-          "startingLine": 214
+          "startingLine": 215
         }
       },
       {
@@ -71,7 +71,7 @@
         "key": "%@ • Daten lokal auf dem Geraet",
         "location": {
           "startingColumn": 39,
-          "startingLine": 216
+          "startingLine": 217
         }
       },
       {
@@ -79,7 +79,7 @@
         "key": "Nicht angemeldet - tippen zum Anmelden oder Registrieren",
         "location": {
           "startingColumn": 94,
-          "startingLine": 216
+          "startingLine": 217
         }
       },
       {
@@ -87,7 +87,7 @@
         "key": "Tom's Software 2.0",
         "location": {
           "startingColumn": 26,
-          "startingLine": 250
+          "startingLine": 251
         }
       },
       {
@@ -95,7 +95,7 @@
         "key": "© 2026 Alle Rechte vorbehalten",
         "location": {
           "startingColumn": 26,
-          "startingLine": 253
+          "startingLine": 254
         }
       }
     ]

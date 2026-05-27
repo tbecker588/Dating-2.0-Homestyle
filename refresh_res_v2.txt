@@ -1,0 +1,16 @@
+HTTP/2 401 
+date: Sat, 23 May 2026 08:02:54 GMT
+content-type: application/json
+content-length: 92
+vary: Origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=HasxpOm1GL9KKdLNqtvGlvv5YWvEik9BWRz95zTbMOqxg7ed6Gb8Khc%2BqYSkyIIYxhAer0yxfvbJJsLQTq0fJyUkz5thIomnQL64m1VLy3WpKR6sCi1isGJXLtuXSfvZCvg%2BHMRB6846Bo8wPLC9ZX3p0qM%3D"}]}
+server: cloudflare
+cf-ray: a0028a84af06fc05-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"data":{},"message":"The request requires valid record authorization token.","status":401}

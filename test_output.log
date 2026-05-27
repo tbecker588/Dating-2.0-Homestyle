@@ -1,0 +1,16 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test -project "Dating 2.0 HomeStyle.xcodeproj" -scheme "Dating 2.0 HomeStyle" -destination "generic/platform=iOS Simulator" CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+2026-05-18 19:53:40.435 xcodebuild[12562:6545541] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-05-18 19:53:40.442 xcodebuild[12562:6545541] Writing error result bundle to /var/folders/sq/2pm_6ngj1gq52g7mfcfrbgd80000gn/T/ResultBundle_2026-18-05_19-53-0040.xcresult
+xcodebuild: error: Unable to find a destination matching the provided destination specifier:
+		{ generic:1, platform:iOS Simulator }
+
+	Ineligible destinations for the "Dating 2.0 HomeStyle" scheme:
+		{ platform:iOS, arch:arm64e, id:00008027-000C10510E12402E, name:iPad Pro 2, error:iOS 26.5 is not installed. Please download and install the platform from Xcode > Settings > Components. }
+		{ platform:iOS, arch:arm64e, id:00008027-000140360E81802E, name:iPhone 17 Pro Max, error:iOS 26.5 is not installed. Please download and install the platform from Xcode > Settings > Components. }
+		{ platform:iOS, arch:arm64e, id:00008150-000D44543C47801C, name:iPhone 17 Pro Max, error:iOS 26.5 is not installed. Please download and install the platform from Xcode > Settings > Components. }
+		{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device, error:iOS 26.5 is not installed. Please download and install the platform from Xcode > Settings > Components. }

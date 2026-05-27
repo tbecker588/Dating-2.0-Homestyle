@@ -1,0 +1,53 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="140" y1="90" x2="864" y2="934" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF1783"/>
+      <stop offset="0.32" stop-color="#8E0F6E"/>
+      <stop offset="1" stop-color="#0E0A38"/>
+    </linearGradient>
+    <linearGradient id="heartLeft" x1="280" y1="248" x2="510" y2="575" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6AAE"/>
+      <stop offset="1" stop-color="#FF0E62"/>
+    </linearGradient>
+    <linearGradient id="heartRight" x1="564" y1="214" x2="755" y2="544" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE9FF"/>
+      <stop offset="0.55" stop-color="#D97DFF"/>
+      <stop offset="1" stop-color="#7A27FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(523 244) rotate(90) scale(432 418)">
+      <stop stop-color="#FF73B9" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FF73B9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="167" y="95" width="692" height="833" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="18" result="effect1_foregroundBlur_0_1"/>
+    </filter>
+  </defs>
+
+  <rect x="70" y="70" width="884" height="884" rx="160" fill="url(#bg)"/>
+  <rect x="76" y="76" width="872" height="872" rx="154" stroke="#FF64BB" stroke-opacity="0.45" stroke-width="12"/>
+  <circle cx="530" cy="246" r="430" fill="url(#glow)"/>
+
+  <g filter="url(#softGlow)">
+    <path d="M333 266C388 214 470 211 521 256L559 291L492 359L454 324C426 298 384 298 356 326C328 354 328 396 356 424L474 542L408 610L290 492C206 408 206 324 290 240C303 227 317 218 333 266Z" fill="url(#heartLeft)"/>
+    <path d="M699 266C644 214 562 211 511 256L473 291L540 359L578 324C606 298 648 298 676 326C704 354 704 396 676 424L558 542L624 610L742 492C826 408 826 324 742 240C729 227 715 218 699 266Z" fill="url(#heartRight)"/>
+    <path d="M512 316C548 264 612 238 670 251C736 265 789 321 797 388C805 454 779 500 718 553L514 730L310 553C249 500 223 454 231 388C239 321 292 265 358 251C416 238 480 264 516 316H512Z" fill="url(#bg)" fill-opacity="0.22"/>
+  </g>
+
+  <g fill="#FFB8DC">
+    <path d="M522 159C538 132 571 125 591 149C611 125 644 132 660 159C676 187 658 215 591 260C524 215 506 187 522 159Z"/>
+    <path d="M673 214C681 201 697 198 707 210C717 198 733 201 741 214C749 228 740 242 707 266C674 242 665 228 673 214Z"/>
+    <path d="M603 249C611 236 627 233 637 245C647 233 663 236 671 249C679 263 670 277 637 301C604 277 595 263 603 249Z"/>
+  </g>
+
+  <text x="176" y="720" fill="#FFF7FF" font-size="146" font-weight="700" font-family="Brush Script MT, Snell Roundhand, Apple Chancery, cursive">Dating</text>
+  <text x="660" y="720" fill="#FF8FC0" font-size="132" font-weight="700" font-family="Brush Script MT, Snell Roundhand, Apple Chancery, cursive">2.0</text>
+  <path d="M184 781C311 742 470 743 602 782C663 800 713 806 818 788" stroke="#FF9BCF" stroke-width="12" stroke-linecap="round"/>
+  <text x="300" y="842" fill="#FF8DDF" font-size="94" font-weight="600" font-family="Brush Script MT, Snell Roundhand, Apple Chancery, cursive">HomeStyle</text>
+  <g fill="#FF7DC6">
+    <circle cx="838" cy="742" r="8"/>
+    <circle cx="785" cy="856" r="10"/>
+    <circle cx="504" cy="799" r="7"/>
+  </g>
+</svg>

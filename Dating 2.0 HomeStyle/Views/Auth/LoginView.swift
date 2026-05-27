@@ -6,10 +6,11 @@ struct LoginView: View {
     @State private var email = ""
     @State private var password = ""
     @State private var errorText = ""
+    @State private var isSubmitting = false
 
     let hasRegisteredAccount: Bool
-    let onLogin: (String, String) -> String?
-    let onRegister: (String, String) -> String?
+    let onLogin: (String, String) async -> String?
+    let onRegister: (String, String) async -> String?
 
     var body: some View {
         VStack(spacing: 24) {
@@ -44,32 +45,52 @@ struct LoginView: View {
                 }
 
                 Button("Anmelden") {
-                    let result = onLogin(email, password)
-                    if let result {
-                        errorText = result
-                    } else {
-                        errorText = ""
-                        dismiss()
+                    Task {
+                        isSubmitting = true
+                        defer { isSubmitting = false }
+
+                        let result = await onLogin(email, password)
+                        if let result {
+                            errorText = result
+                        } else {
+                            errorText = ""
+                            dismiss()
+                        }
                     }
                 }
                 .buttonStyle(.borderedProminent)
                 .controlSize(.large)
                 .frame(maxWidth: .infinity)
-                .disabled(isInputInvalid)
+                .disabled(isInputInvalid || isSubmitting)
 
                 Button("Registrieren") {
-                    let result = onRegister(email, password)
-                    if let result {
-                        errorText = result
-                    } else {
-                        errorText = ""
-                        dismiss()
+                    Task {
+                        isSubmitting = true
+                        defer { isSubmitting = false }
+
+                        let result = await onRegister(email, password)
+                        if let result {
+                            errorText = result
+                        } else {
+                            errorText = ""
+                            dismiss()
+                        }
                     }
                 }
                 .buttonStyle(.bordered)
                 .controlSize(.large)
                 .frame(maxWidth: .infinity)
-                .disabled(isInputInvalid)
+                .disabled(isInputInvalid || isSubmitting)
+
+                Text("Neue Konten bekommen sofort eine Bestaetigungs-Mail. Anmeldung und Profil-Setup laufen trotzdem direkt weiter.")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+
+                if isSubmitting {
+                    ProgressView()
+                        .frame(maxWidth: .infinity)
+                }
             }
 
             Spacer()

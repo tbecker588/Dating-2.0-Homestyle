@@ -98,6 +98,11 @@
     "llvm-bc" : "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/build/Dating 2.0 HomeStyle.build/Release-iphonesimulator/Dating 2.0 HomeStyle.build/Objects-normal/arm64/MainTabView.bc",
     "object" : "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/build/Dating 2.0 HomeStyle.build/Release-iphonesimulator/Dating 2.0 HomeStyle.build/Objects-normal/arm64/MainTabView.o"
   },
+  "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Profile/EditProfileView.swift" : {
+    "index-unit-output-path" : "/Dating 2.0 HomeStyle.build/Release-iphonesimulator/Dating 2.0 HomeStyle.build/Objects-normal/arm64/EditProfileView.o",
+    "llvm-bc" : "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/build/Dating 2.0 HomeStyle.build/Release-iphonesimulator/Dating 2.0 HomeStyle.build/Objects-normal/arm64/EditProfileView.bc",
+    "object" : "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/build/Dating 2.0 HomeStyle.build/Release-iphonesimulator/Dating 2.0 HomeStyle.build/Objects-normal/arm64/EditProfileView.o"
+  },
   "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Profile/MyProfileView.swift" : {
     "index-unit-output-path" : "/Dating 2.0 HomeStyle.build/Release-iphonesimulator/Dating 2.0 HomeStyle.build/Objects-normal/arm64/MyProfileView.o",
     "llvm-bc" : "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/build/Dating 2.0 HomeStyle.build/Release-iphonesimulator/Dating 2.0 HomeStyle.build/Objects-normal/arm64/MyProfileView.bc",

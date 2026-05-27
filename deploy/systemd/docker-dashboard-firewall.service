@@ -1,0 +1,13 @@
+[Unit]
+Description=Restrict Docker dashboards to LAN clients
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/bin/apply-docker-dashboard-firewall.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

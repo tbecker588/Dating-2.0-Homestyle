@@ -1,0 +1,4 @@
+2026-05-21 21:41:43.734 xcodebuild[6846:8476816] Writing error result bundle to /var/folders/sq/2pm_6ngj1gq52g7mfcfrbgd80000gn/T/ResultBundle_2026-21-05_21-41-0043.xcresult
+2026-05-21 21:41:43.734 xcodebuild[6846:8476816] Writing error result bundle to /var/folders/sq/2pm_6ngj1gq52g7mfcfrbgd80000gn/T/ResultBundle_2026-21-05_21-41-0043.xcresult
+xcodebuild: error: Unknown build action 'count:'.
+xcodebuild: error: Unknown build action 'count:'.

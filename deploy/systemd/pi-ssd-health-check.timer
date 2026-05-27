@@ -1,0 +1,10 @@
+[Unit]
+Description=Weekly SSD health check timer
+
+[Timer]
+OnCalendar=Sun 11:00:00
+Persistent=true
+Unit=pi-ssd-health-check.service
+
+[Install]
+WantedBy=timers.target

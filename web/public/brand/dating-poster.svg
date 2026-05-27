@@ -1,0 +1,82 @@
+<svg width="900" height="1600" viewBox="0 0 900 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="posterBg" x1="84" y1="60" x2="785" y2="1530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#140214"/>
+      <stop offset="0.45" stop-color="#1D0633"/>
+      <stop offset="1" stop-color="#04020A"/>
+    </linearGradient>
+    <linearGradient id="posterPink" x1="104" y1="0" x2="810" y2="1240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF2F98"/>
+      <stop offset="1" stop-color="#8A32FF"/>
+    </linearGradient>
+    <linearGradient id="cta" x1="108" y1="1118" x2="789" y2="1118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3A9D"/>
+      <stop offset="1" stop-color="#FF0F5A"/>
+    </linearGradient>
+    <radialGradient id="beam" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(454 761) rotate(90) scale(658 420)">
+      <stop stop-color="#FF3AA6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FF3AA6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="1600" rx="0" fill="url(#posterBg)"/>
+  <circle cx="455" cy="838" r="532" fill="url(#beam)"/>
+  <path d="M95 1428C173 1269 309 1206 463 1206C617 1206 744 1269 815 1428" stroke="#6A1C78" stroke-width="2" opacity="0.45"/>
+  <path d="M128 309L248 398" stroke="#FF1794" stroke-width="4" opacity="0.3"/>
+  <path d="M718 255L565 384" stroke="#8A32FF" stroke-width="4" opacity="0.28"/>
+
+  <text x="100" y="210" fill="#FFF9FF" font-size="118" font-weight="900" font-family="Avenir Next, Arial, sans-serif">LIEBE.</text>
+  <text x="100" y="330" fill="#FFF9FF" font-size="118" font-weight="900" font-family="Avenir Next, Arial, sans-serif">NEU GEDACHT.</text>
+
+  <rect x="100" y="368" width="685" height="72" rx="12" fill="url(#posterPink)"/>
+  <text x="128" y="420" fill="#FFF9FF" font-size="50" font-weight="800" font-family="Avenir Next, Arial, sans-serif">DEIN MATCH. DEIN STYLE. DEIN MOMENT.</text>
+
+  <circle cx="111" cy="131" r="16" fill="#FF52A6"/>
+  <circle cx="739" cy="185" r="12" fill="#FF52A6"/>
+  <circle cx="821" cy="392" r="18" fill="#FF6AB7"/>
+  <circle cx="783" cy="1142" r="10" fill="#FF69C2"/>
+
+  <g transform="translate(157 500) scale(0.57)">
+    <rect x="0" y="0" width="1024" height="1024" rx="160" fill="url(#posterPink)" fill-opacity="0.1"/>
+    <rect x="0" y="0" width="1024" height="1024" rx="160" fill="url(#posterBg)"/>
+    <rect x="6" y="6" width="1012" height="1012" rx="154" stroke="#FF64BB" stroke-opacity="0.45" stroke-width="12"/>
+    <path d="M333 266C388 214 470 211 521 256L559 291L492 359L454 324C426 298 384 298 356 326C328 354 328 396 356 424L474 542L408 610L290 492C206 408 206 324 290 240C303 227 317 218 333 266Z" fill="#FF1D73"/>
+    <path d="M699 266C644 214 562 211 511 256L473 291L540 359L578 324C606 298 648 298 676 326C704 354 704 396 676 424L558 542L624 610L742 492C826 408 826 324 742 240C729 227 715 218 699 266Z" fill="#D089FF"/>
+    <path d="M512 316C548 264 612 238 670 251C736 265 789 321 797 388C805 454 779 500 718 553L514 730L310 553C249 500 223 454 231 388C239 321 292 265 358 251C416 238 480 264 516 316H512Z" fill="#1D0633" fill-opacity="0.28"/>
+    <text x="176" y="720" fill="#FFF7FF" font-size="146" font-weight="700" font-family="Brush Script MT, Snell Roundhand, Apple Chancery, cursive">Dating</text>
+    <text x="660" y="720" fill="#FF8FC0" font-size="132" font-weight="700" font-family="Brush Script MT, Snell Roundhand, Apple Chancery, cursive">2.0</text>
+    <path d="M184 781C311 742 470 743 602 782C663 800 713 806 818 788" stroke="#FF9BCF" stroke-width="12" stroke-linecap="round"/>
+    <text x="300" y="842" fill="#FF8DDF" font-size="94" font-weight="600" font-family="Brush Script MT, Snell Roundhand, Apple Chancery, cursive">HomeStyle</text>
+  </g>
+
+  <g fill="#FFFFFF" font-family="Avenir Next, Arial, sans-serif">
+    <circle cx="96" cy="618" r="34" fill="#FF2F98"/>
+    <text x="156" y="607" font-size="30" font-weight="900" fill="#FF5CB1">ECHTE</text>
+    <text x="156" y="643" font-size="30" font-weight="900" fill="#FF5CB1">VERBINDUNGEN</text>
+    <text x="156" y="687" font-size="26" font-weight="500" fill="#FFF7FF">Finde Menschen,</text>
+    <text x="156" y="720" font-size="26" font-weight="500" fill="#FFF7FF">die wirklich zu dir passen.</text>
+
+    <circle cx="96" cy="819" r="34" fill="#FF2F98"/>
+    <text x="156" y="809" font-size="30" font-weight="900" fill="#FF5CB1">MODERN &amp;</text>
+    <text x="156" y="845" font-size="30" font-weight="900" fill="#FF5CB1">INTUITIV</text>
+    <text x="156" y="889" font-size="26" font-weight="500" fill="#FFF7FF">Schnell, einfach</text>
+    <text x="156" y="922" font-size="26" font-weight="500" fill="#FFF7FF">und voller Energie.</text>
+
+    <circle cx="96" cy="1020" r="34" fill="#FF2F98"/>
+    <text x="156" y="1009" font-size="30" font-weight="900" fill="#FF5CB1">SICHER &amp;</text>
+    <text x="156" y="1045" font-size="30" font-weight="900" fill="#FF5CB1">VERTRAUENSVOLL</text>
+    <text x="156" y="1089" font-size="26" font-weight="500" fill="#FFF7FF">Deine Privatsphäre</text>
+    <text x="156" y="1122" font-size="26" font-weight="500" fill="#FFF7FF">liegt uns am Herzen.</text>
+  </g>
+
+  <rect x="76" y="1175" width="748" height="182" rx="28" fill="#0E0A1D" stroke="#FF4BA9" stroke-width="4"/>
+  <circle cx="158" cy="1266" r="54" fill="url(#cta)"/>
+  <text x="228" y="1237" fill="#FF5CB1" font-size="56" font-weight="900" font-family="Avenir Next, Arial, sans-serif">JETZT ONLINE!</text>
+  <text x="228" y="1310" fill="#FFFFFF" font-size="82" font-weight="900" font-family="Avenir Next, Arial, sans-serif">APP.TOBEDE.COM</text>
+  <text x="228" y="1362" fill="#FFF7FF" font-size="34" font-weight="500" font-family="Avenir Next, Arial, sans-serif">Dein neues Dating-Erlebnis wartet auf dich!</text>
+
+  <text x="165" y="1482" fill="#A14BFF" font-size="84" font-weight="900" font-family="Avenir Next, Arial, sans-serif">iOS</text>
+  <text x="338" y="1482" fill="#FFF7FF" font-size="58" font-weight="900" font-family="Avenir Next, Arial, sans-serif">FOLGT</text>
+  <text x="338" y="1542" fill="#FF4EA9" font-size="58" font-weight="900" font-family="Avenir Next, Arial, sans-serif">DEMNÄCHST!</text>
+  <text x="164" y="1582" fill="#FFF7FF" font-size="26" font-weight="600" font-family="Avenir Next, Arial, sans-serif">Swipe. Match. Love.</text>
+</svg>

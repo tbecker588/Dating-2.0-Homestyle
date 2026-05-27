@@ -1,0 +1,152 @@
+{
+  "source": "/Users/thomasbecker/Desktop/Xcode Projekte/Dating 2.0 HomeStyle/Dating 2.0 HomeStyle/Views/Chat/UnlockedChatsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Meine Chats",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 188
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ein Chat kostet 2 Token. Kontaktdaten werden davon getrennt erst nach beidseitiger Kontaktfreigabe sichtbar.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 138
+        }
+      },
+      {
+        "comment": "",
+        "key": "Offene Freigaben",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "Eingehende Kontaktanfragen",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Noch keine Chats",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 136
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chats aktiv",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 142
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kontaktdaten freigegeben",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 169
+        }
+      },
+      {
+        "comment": "",
+        "key": "10 Token kaufen",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Token-Guthaben",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld Token verfuegbar",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chats und Kontaktfreigaben werden erst sichtbar, wenn dein eigenes Profil verifiziert ist.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kontaktanfrage gesendet - 1 Token erst bei beidseitiger Freigabe",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "Moechte deine Kontaktdaten freischalten. Bei Annahme wird 1 Token verbraucht.",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 105
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ablehnen",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 112
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annehmen",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 121
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chat + Kontaktdaten freigeschaltet",
+        "location": {
+          "startingColumn": 92,
+          "startingLine": 158
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chat freigeschaltet",
+        "location": {
+          "startingColumn": 131,
+          "startingLine": 158
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kontaktanfrage erfolgreich - beide haben je 1 Token verbraucht",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 179
+        }
+      }
+    ]
+  },
+  "version": 1
+}
